@@ -1,0 +1,6 @@
+@UrlShortnerFinal_HostAddress = http://localhost:5150
+
+GET {{UrlShortnerFinal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
